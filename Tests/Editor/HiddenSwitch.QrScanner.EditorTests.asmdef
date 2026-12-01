@@ -1,0 +1,13 @@
+{
+  "name": "HiddenSwitch.QrScanner.EditorTests",
+  "rootNamespace": "HiddenSwitch.QrScanner.Tests",
+  "references": [
+    "HiddenSwitch.QrScanner"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

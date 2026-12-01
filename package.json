@@ -1,0 +1,7 @@
+{
+  "name": "com.hiddenswitch.qr-scanner",
+  "version": "0.2.0",
+  "displayName": "Hidden Switch QR Scanner",
+  "description": "On-device QR scanning from the browser camera or a chosen image, with themeable WebGL UI.",
+  "unity": "6000.0"
+}
